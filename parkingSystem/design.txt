@@ -1,0 +1,22 @@
+Design a parking system — assumptions, API, and code
+Assumptions
+
+Multi-level parking lot (levels optional). For simplicity: single lot with different spot types: Small, Medium, Large.
+
+Cars have types: small, medium, large. A car can park in a spot of its size or larger (e.g., small car in medium spot).
+
+When parking, system returns a ticket id. When leaving, user provides ticket id.
+
+Supports queries: park, leave, getAvailable(spottype). No concurrency primitives included (single-threaded demo). Easy to extend.
+
+Extra design notes (good to mention in interview)
+
+Scalability: For many concurrent users, use distributed locks, partition lot by zone, and use in-memory caches (Redis) for fast availability counters.
+
+Consistency: Use optimistic allocation + transactional DB write to avoid double-assigning a spot.
+
+Reservation & payment: Add reservation objects, payment flow, expiration timers.
+
+Monitoring: track occupancy metrics (Grafana + Prometheus) and alert when near full.
+
+APIs: POST /park {plate,type} → ticket; POST /leave {ticket} → success; GET /availability.

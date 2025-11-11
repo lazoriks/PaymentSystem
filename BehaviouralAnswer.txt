@@ -1,0 +1,25 @@
+Behavioural answer — Tell me about a time when you had a disagreement with a teammate and how you handled it (STAR)
+
+Situation: On a previous freelance project we had to pick between two approaches for an API: 
+my teammate wanted a single large endpoint that returned a rich payload; 
+I preferred multiple smaller endpoints and GraphQL-like aggregation. The deadline was tight and the team split.
+
+Task: We needed a solution that preserved performance, kept the frontend simple, 
+and allowed incremental development — without blocking the sprint.
+
+Action: I proposed a short experiment: implement one feature twice 
+(one small endpoint + client aggregation, and one larger aggregated endpoint) 
+as prototypes over two days. I wrote measurable criteria 
+(payload size, average latency, lines of frontend code needed) 
+and asked the team to run both implementations locally and record the numbers. 
+I also scheduled a 30-minute demo where we walked through both implementations and the tradeoffs.
+
+Result: The numbers showed the small-endpoints approach had slightly lower latency and made caching simpler; 
+the team also found the frontend code clearer. 
+Because both approaches were prototyped and measured, the decision felt objective 
+— we adopted the small endpoint pattern and reduced scope risk. 
+The experiment also improved team trust: the teammate who preferred the big endpoint later thanked me 
+because the prototype revealed a corner case they hadn’t considered. We delivered on time.
+
+Why this is good: shows calm conflict resolution, data-driven decision making, 
+willingness to prototype and compromise, and result orientation.

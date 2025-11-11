@@ -1,0 +1,127 @@
+API (Application Programming Interface)
+
+Типи API
+
+REST API — найпоширеніший, використовує HTTP-запити (GET, POST, PUT, DELETE).
+
+SOAP API — старіший, працює через XML.
+
+GraphQL API — сучасний підхід, клієнт сам вибирає, які дані потрібні.
+
+🔹 Основні HTTP-методи
+
+GET – отримати дані.
+
+POST – створити нові дані.
+
+PUT – оновити існуючі дані.
+
+DELETE – видалити дані.
+
+🔹 Формати даних
+
+Найчастіше використовуються JSON або XML.
+
+JSON легший для читання і популярний у сучасних вебдодатках.
+
+🔹 Коди відповідей (HTTP Status Codes)
+
+200 OK – все добре.
+
+201 Created – створено успішно.
+
+400 Bad Request – помилка на стороні клієнта.
+
+401 Unauthorized – потрібна авторизація.
+
+404 Not Found – ресурс не знайдено.
+
+500 Internal Server Error – помилка на сервері.
+
+🔹 Аутентифікація
+
+API може бути відкритим або захищеним.
+
+Захищені API вимагають API Key, JWT Token або OAuth 2.0 для доступу.
+
+🔹 Документація
+
+Для зручності використовують Swagger / OpenAPI, щоб бачити всі ендпоінти та тестувати запити.
+
+🔹 Приклади
+
+Виклик через curl або Postman.
+
+Frontend (Angular/React) робить запити до Backend (Java/Spring) через REST API.
+
+🔹 1. REST API
+
+Most common type.
+
+Uses simple HTTP methods: GET, POST, PUT, DELETE.
+
+Sends data in JSON format (easy to read).
+
+Stateless — each request is independent.
+
+Example: Almost all modern web and mobile apps use REST.
+
+🟢 Use when:
+You need a simple, fast, and standard API for web or mobile apps.
+
+🔹 2. SOAP API
+
+Older and more strict format.
+
+Uses XML to send data.
+
+Has built-in security and error handling.
+
+Heavier and more complex than REST.
+
+🟡 Use when:
+You work with enterprise systems, banking, or government services where high security and strict rules are required.
+
+🔹 3. GraphQL API
+
+Newer technology from Facebook.
+
+Client can ask exactly for the data it needs (no more, no less).
+
+Works with one single endpoint instead of many.
+
+Reduces over-fetching and under-fetching of data.
+
+🟢 Use when:
+You need flexible and efficient data requests — for example, in modern apps with complex UI or multiple data sources.
+
+🔹 4. gRPC
+
+Uses binary format (Protocol Buffers) — very fast.
+
+Good for microservices and internal communication between servers.
+
+Not ideal for browsers (harder to test manually).
+
+🟢 Use when:
+You build high-performance backend systems or microservices that need to talk to each other quickly.
+
+🔹 5. WebSocket API
+
+Keeps a constant connection between client and server.
+
+Allows real-time communication (data goes both ways).
+
+🟢 Use when:
+You need live updates — for example, chat apps, stock tickers, or online games.
+
+
+“There are a few main types of APIs: REST, SOAP, GraphQL, gRPC, and WebSocket.
+
+REST is the most common — it’s simple, uses HTTP and JSON, and works great for web or mobile apps.
+SOAP is older and more strict; it uses XML and is usually used in enterprise or banking systems where strong security is needed.
+GraphQL is newer — it lets the client ask exactly for the data it needs, which is great for modern apps with complex interfaces.
+gRPC is very fast and is often used for communication between microservices on the backend.
+And WebSocket is used for real-time data, like chats or live updates.
+
+So, I’d use REST for most public APIs, SOAP for enterprise systems, GraphQL for flexible modern apps, gRPC for backend microservices, and WebSocket for real-time features.”
